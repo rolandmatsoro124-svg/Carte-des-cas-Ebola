@@ -1,0 +1,1 @@
+window.OGIS_LAYER_MANIFEST = {"version":1,"generator":"qgis2web","mapFormat":"openlayers","projectTitle":"project","nextPermalink":2,"layers":[{"qgisId":"BUTEMBO_b7efb832_a871_4e33_a16b_26cd65377cac","permalink":"001","dataHash":"sha256:5b31f3c91408457fa6889a3876fc46053d3277b97a3d54bbe01432b24828f8ce","pbfHash":null,"pbfOptions":null,"outputKey":"BUTEMBO_0"}]};
